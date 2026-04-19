@@ -1,0 +1,16 @@
+id,type,latitude,longitude,priority,status,source,details,image,timestamp,confidence
+OSN-001,OSINT,28.6139,77.2090,HIGH,ACTIVE,Twitter/X,"Unusual troop movement reported near northern border checkpoint. Multiple eyewitness accounts corroborated.",img1.jpg,2026-04-15,75
+OSN-002,OSINT,19.0760,72.8777,MEDIUM,ACTIVE,NewsAPI,"Local media reports infrastructure disruptions in port area. Shipping routes affected.",img2.jpg,2026-04-16,60
+OSN-003,OSINT,13.0827,80.2707,LOW,ARCHIVED,Reddit/Forums,"Unverified social media activity suggesting unusual activity near southern coast.",img3.jpg,2026-04-12,35
+HMN-001,HUMINT,12.9716,77.5946,CRITICAL,PENDING,Field Agent A,"Asset reports abnormal vehicle convoys at night for 3 consecutive days. Possible arms movement.",img4.jpg,2026-04-14,90
+HMN-002,HUMINT,22.5726,88.3639,HIGH,VERIFIED,Field Agent B,"Contact confirms supply chain disruption affecting region. Logistics hubs compromised.",img5.jpg,2026-04-17,85
+HMN-003,HUMINT,17.3850,78.4867,HIGH,ACTIVE,Source DELTA-7,"Local informant reports foreign nationals conducting surveillance of critical infrastructure.",img6.jpg,2026-04-18,78
+IMG-001,IMINT,23.0225,72.5714,HIGH,CONFIRMED,SAR-1,"Satellite confirms 4 new structures at coordinates. Possible staging area. Dimensions suggest heavy equipment.",img7.jpg,2026-04-15,95
+IMG-002,IMINT,26.9124,75.7873,MEDIUM,ACTIVE,SAR-2,"Thermal imaging shows heat signatures inconsistent with known civilian facilities.",img8.jpg,2026-04-16,70
+IMG-003,IMINT,21.1702,72.8311,LOW,ACTIVE,UAV-7,"UAV footage shows increased small boat activity near coastal zone. Possible smuggling.",img9.jpg,2026-04-18,55
+IMG-004,IMINT,15.8497,74.4977,CRITICAL,CONFIRMED,SAR-3,"High-resolution imagery confirms missile launcher components at suspected depot location.",img10.jpg,2026-04-19,97
+OSN-004,OSINT,25.3176,82.9739,MEDIUM,ACTIVE,TelegramMonitor,"Encrypted channel activity spiked 300%. Keyword analysis suggests coordinated communication.",img11.jpg,2026-04-17,65
+HMN-004,HUMINT,26.8467,80.9462,CRITICAL,PENDING,Field Agent C,"Embedded contact reports underground facility construction 12km east of last known coordinates.",img12.jpg,2026-04-13,88
+IMG-005,IMINT,29.0588,76.0856,HIGH,ACTIVE,Sentinel-2,"Multi-spectral imaging detects chemical compound signatures near industrial site.",img13.jpg,2026-04-16,82
+OSN-005,OSINT,21.1458,79.0882,LOW,ARCHIVED,OSINT-Platform,"Public flight tracker anomalies logged. Aircraft callsign changed mid-route.",img14.jpg,2026-04-11,40
+HMN-005,HUMINT,23.2156,77.3943,HIGH,VERIFIED,Source ECHO-3,"Confirmed meeting between regional brokers and unidentified foreign nationals.",img15.jpg,2026-04-18,91
