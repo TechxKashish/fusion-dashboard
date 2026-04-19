@@ -2,6 +2,11 @@
 
 A tactical dark-themed intelligence dashboard visualizing OSINT, HUMINT, and IMINT data on an interactive geospatial map.
 
+🌐 Live Demo
+
+🚀 Explore the app:
+https://fusion-dashboard-4f7yhcurnfaesczd3kgkr3.streamlit.app/
+
 ## Features
 
 - **Geospatial Map** — Interactive Plotly/Mapbox terrain map with hover-over intel popups
